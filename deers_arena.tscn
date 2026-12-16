@@ -1,8 +1,25 @@
 [gd_scene format=3 uid="uid://bqjjyw6ixqleh"]
 
 [ext_resource type="PackedScene" uid="uid://bfmogbwq5iws0" path="res://Charecter.tscn" id="1_k7kp5"]
+[ext_resource type="Texture2D" uid="uid://lnit5dl5kgty" path="res://{725F9D5C-0A47-4E7E-B2A5-03C543DB3685}-Photoroom.png" id="1_yiton"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4yvpi"]
+size = Vector2(130.5, 41.5)
 
 [node name="deers arena" type="Node2D" unique_id=20217743]
+y_sort_enabled = true
 
 [node name="player" parent="." unique_id=1564808559 instance=ExtResource("1_k7kp5")]
-position = Vector2(589, 270)
+position = Vector2(478, 341)
+
+[node name="Christmas tree" type="Sprite2D" parent="." unique_id=644746202]
+position = Vector2(126, 289)
+texture = ExtResource("1_yiton")
+offset = Vector2(0, -170)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Christmas tree" unique_id=1842921510]
+position = Vector2(-3, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Christmas tree/StaticBody2D" unique_id=1029388471]
+position = Vector2(-1, 2)
+shape = SubResource("RectangleShape2D_4yvpi")

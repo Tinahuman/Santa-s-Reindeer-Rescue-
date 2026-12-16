@@ -11,9 +11,17 @@ var last_direction: Vector2= Vector2.RIGHT
 
 @onready var animated_sprite_2d_2: AnimatedSprite2D = $AnimatedSprite2D2
 
-func _physics_process(delta: float)-> void:
+func _physics_process(_delta: float)-> void:
 	process_movement()
+	process_animation()
 	move_and_slide()
+
+
+
+
+#ANIMATION AND MOVEMENTS
+
+#Direction input
 
 func process_movement() -> void:
 	var direction:= Input.get_vector(\"Left\",\"Right\",\"Up\",\"Down\")
@@ -24,17 +32,15 @@ func process_movement() -> void:
 	
 	else:
 		velocity = Vector2.ZERO
-		
-	process_animation(last_direction)
 	
-func process_animation(direction)-> void:
+#ANIMATION BASED ON DIRECTION
+func process_animation()-> void:
 	if velocity != Vector2.ZERO:
-		play_animation(\"walk\",direction)
+		play_animation(\"walk\",last_direction)
 	else:
-		play_animation(\"i\",direction)
+		play_animation(\"i\",last_direction)
 	
-	
-	
+
 func play_animation(prefix: String, dir: Vector2)-> void:
 	if dir.x>0:
 		animated_sprite_2d_2.play(prefix+ \"_r\")
@@ -320,12 +326,21 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hw6kt"]
+size = Vector2(33, 5)
+
 [node name="player" type="CharacterBody2D" unique_id=1564808559]
+position = Vector2(1, 1)
 script = SubResource("GDScript_dsygm")
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=614907906]
-position = Vector2(8, -11)
+position = Vector2(1, 11)
 scale = Vector2(8.375, 8.5)
 sprite_frames = SubResource("SpriteFrames_hw6kt")
 animation = &"walk_f"
 frame_progress = 0.16480708
+offset = Vector2(0, -8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=404917736]
+position = Vector2(-5, 5)
+shape = SubResource("RectangleShape2D_hw6kt")
