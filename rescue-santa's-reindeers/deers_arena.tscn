@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bqjjyw6ixqleh"]
 
-[ext_resource type="PackedScene" uid="uid://dpgifd4sm31ty" path="res://deerfinding1.tscn" id="1_k7kp5"]
+[ext_resource type="PackedScene" uid="uid://bfmogbwq5iws0" path="res://Charecter.tscn" id="1_k7kp5"]
 
 [node name="deers arena" type="Node2D" unique_id=20217743]
 
