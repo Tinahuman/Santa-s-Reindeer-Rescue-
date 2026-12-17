@@ -334,7 +334,7 @@ animations = [{
 size = Vector2(44, 25)
 
 [node name="player" type="CharacterBody2D" unique_id=1564808559]
-position = Vector2(1, 1)
+position = Vector2(5.9604645e-08, 3.9999998)
 scale = Vector2(0.7, 0.7)
 script = SubResource("GDScript_dsygm")
 metadata/_edit_group_ = true
@@ -351,7 +351,10 @@ offset = Vector2(0, -8)
 position = Vector2(1, -12.5)
 shape = SubResource("RectangleShape2D_hw6kt")
 
-[node name="playerfocus" type="Camera2D" parent="." unique_id=865732414]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=373820860]
+modulate = Color(0.92638594, 0.57159907, 0.2555407, 1)
 zoom = Vector2(1.5, 1.5)
-limit_smoothed = true
+process_callback = 0
+limit_enabled = false
 position_smoothing_enabled = true
+rotation_smoothing_enabled = true
