@@ -10,6 +10,7 @@ const SPEED = 300
 var last_direction: Vector2= Vector2.RIGHT
 
 @onready var animated_sprite_2d_2: AnimatedSprite2D = $AnimatedSprite2D2
+@onready var camera: Camera2D =$playerfocus
 
 func _physics_process(_delta: float)-> void:
 	process_movement()
@@ -53,6 +54,11 @@ func play_animation(prefix: String, dir: Vector2)-> void:
 		
 	elif dir.x<0:
 		animated_sprite_2d_2.play(prefix+ \"_l\")
+		
+
+func teleport_to_location(new_location):
+	position= new_location
+	camera.reset_smoothing()
 	
 		
 	
@@ -347,6 +353,6 @@ offset = Vector2(0, -8)
 position = Vector2(1, -12.5)
 shape = SubResource("RectangleShape2D_hw6kt")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=865732414]
+[node name="playerfocus" type="Camera2D" parent="." unique_id=865732414]
 zoom = Vector2(1.5, 1.5)
 position_smoothing_enabled = true
