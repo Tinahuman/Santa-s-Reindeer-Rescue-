@@ -327,14 +327,16 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hw6kt"]
-size = Vector2(33, 5)
+size = Vector2(44, 25)
 
 [node name="player" type="CharacterBody2D" unique_id=1564808559]
 position = Vector2(1, 1)
+scale = Vector2(0.8, 0.8)
 script = SubResource("GDScript_dsygm")
+metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=614907906]
-position = Vector2(1, 11)
+position = Vector2(6, 0)
 scale = Vector2(8.375, 8.5)
 sprite_frames = SubResource("SpriteFrames_hw6kt")
 animation = &"walk_f"
@@ -342,5 +344,5 @@ frame_progress = 0.16480708
 offset = Vector2(0, -8)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=404917736]
-position = Vector2(-5, 5)
+position = Vector2(1, -12.5)
 shape = SubResource("RectangleShape2D_hw6kt")
