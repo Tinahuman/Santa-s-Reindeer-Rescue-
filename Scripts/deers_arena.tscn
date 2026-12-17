@@ -19,7 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://c6jqdm1g78vhy" path="res://Object assets/{9B0A904F-9442-4D38-9E6A-E8DE9D1D211A}.png" id="16_tmm02"]
 [ext_resource type="Texture2D" uid="uid://bu7864gvma4jd" path="res://Object assets/{82F514B8-7C12-4C53-A2E0-E7BD2BDE96C9}.png" id="17_mj3y3"]
 [ext_resource type="Texture2D" uid="uid://cxn7a3wmfkp76" path="res://Object assets/{2E9AA637-2D8E-4E82-B16D-5D9F3D3B5831}-Photoroom.png" id="18_tmm02"]
-[ext_resource type="PackedScene" uid="uid://bl3vjiasv330j" path="res://Scripts/hotchoco.tscn" id="20_4mimn"]
+[ext_resource type="PackedScene" uid="uid://bl3vjiasv330j" path="res://Scripts/hot cocoa.tscn" id="20_4mimn"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1i233"]
 

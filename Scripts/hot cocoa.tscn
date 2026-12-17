@@ -36,9 +36,11 @@ script = ExtResource("1_s71l2")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1213741558]
 sprite_frames = SubResource("SpriteFrames_hw6kt")
 animation = &"hotchoco"
-frame_progress = 0.7724362
+autoplay = "hotchoco"
+frame_progress = 0.1600232
 
 [node name="collectablecomponents" parent="." unique_id=1825183524 instance=ExtResource("5_g65gd")]
+collectable_name = "hot cocoa"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="collectablecomponents" unique_id=1130037035]
 position = Vector2(2, 13)
