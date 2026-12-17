@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bfx7xw4gregjg"]
 
-[ext_resource type="Texture2D" uid="uid://5ymhyyefgngh" path="res://strips/snowman_19_spin_8f.png" id="1_1q3gv"]
-[ext_resource type="Texture2D" uid="uid://cef7xlq6ucc5e" path="res://strips/snowman_01_idle_8f.png" id="2_tp1v6"]
-[ext_resource type="Texture2D" uid="uid://b4ebech6irqaf" path="res://strips/snowman_02_walk_8f.png" id="3_v6o6q"]
+[ext_resource type="Texture2D" uid="uid://5ymhyyefgngh" path="res://Santa, map and deers assets/snowman taiyaki strips/snowman_19_spin_8f.png" id="1_1q3gv"]
+[ext_resource type="Texture2D" uid="uid://cef7xlq6ucc5e" path="res://Santa, map and deers assets/snowman taiyaki strips/snowman_01_idle_8f.png" id="2_tp1v6"]
+[ext_resource type="Texture2D" uid="uid://b4ebech6irqaf" path="res://Santa, map and deers assets/snowman taiyaki strips/snowman_02_walk_8f.png" id="3_v6o6q"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p6fu7"]
 atlas = ExtResource("1_1q3gv")

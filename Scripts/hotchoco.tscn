@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bl3vjiasv330j"]
+
+[ext_resource type="Texture2D" uid="uid://c23cfahfn1k2a" path="res://Object assets/hot choho ani/fastchoco2.png" id="1_cxrwb"]
+[ext_resource type="Script" uid="uid://b6o2cwpt7a7m8" path="res://Scripts/hotchoco.gd" id="1_s71l2"]
+[ext_resource type="Texture2D" uid="uid://br5ugyc5phku4" path="res://Object assets/hot choho ani/fastchoco3.png" id="2_s71l2"]
+[ext_resource type="Texture2D" uid="uid://1c4r0dxcoqog" path="res://Object assets/hot choho ani/fastchoco4.png" id="3_gisw6"]
+[ext_resource type="Texture2D" uid="uid://dk42606pc47hp" path="res://Object assets/hot choho ani/fastchoco5.png" id="4_sqsp1"]
+[ext_resource type="PackedScene" uid="uid://d3guctvijy3nb" path="res://Scripts/collectablecomponent.tscn" id="5_g65gd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hw6kt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cxrwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_s71l2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gisw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sqsp1")
+}],
+"loop": 1,
+"name": &"hotchoco",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7x3bt"]
+radius = 27.0
+
+[node name="hotchoco" type="Sprite2D" unique_id=407905333]
+script = ExtResource("1_s71l2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1213741558]
+sprite_frames = SubResource("SpriteFrames_hw6kt")
+animation = &"hotchoco"
+frame_progress = 0.7724362
+
+[node name="collectablecomponents" parent="." unique_id=1825183524 instance=ExtResource("5_g65gd")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collectablecomponents" unique_id=1130037035]
+position = Vector2(2, 13)
+shape = SubResource("CircleShape2D_7x3bt")

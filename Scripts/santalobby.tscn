@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cqwxskepn7wnd"]
+
+[ext_resource type="Texture2D" uid="uid://bs6tgqxrnd11x" path="res://Santa, map and deers assets/santadeer1.png" id="1_bqsuc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7x3bt"]
+size = Vector2(31, 5)
+
+[node name="Node2D" type="Node2D" unique_id=39396077]
+
+[node name="Santadeer1" type="Sprite2D" parent="." unique_id=1528680770]
+position = Vector2(-0.9999981, 39)
+scale = Vector2(2.2222223, 1.8103448)
+texture = ExtResource("1_bqsuc")
+offset = Vector2(0, -25)
+region_enabled = true
+region_rect = Rect2(432, 168, 36, 58)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1281213464]
+position = Vector2(-5, 37)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=796062762]
+position = Vector2(5.5, 4.5)
+shape = SubResource("RectangleShape2D_7x3bt")
