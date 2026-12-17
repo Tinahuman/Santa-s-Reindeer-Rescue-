@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmcowrp41etm2"
-path="res://.godot/imported/fence-shadow.png-b39d0f6570202fc8c944da91bcdb850b.ctex"
+uid="uid://bcpdxgj3ikopw"
+path="res://.godot/imported/fence.png-f5ea89fd6270a20bc8a6776fbf0d4796.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/fence-shadow.png"
-dest_files=["res://.godot/imported/fence-shadow.png-b39d0f6570202fc8c944da91bcdb850b.ctex"]
+source_file="res://Santa and deers/fence.png"
+dest_files=["res://.godot/imported/fence.png-f5ea89fd6270a20bc8a6776fbf0d4796.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pvk60e6ronxj"
-path="res://.godot/imported/fence.png-5ba66d90df7840b0d4b1ae4c08842b67.ctex"
+uid="uid://cbf3isej7wnr6"
+path="res://.godot/imported/snow-tilemap.png-79bd22718172e460b530728d462c5d87.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://player/fence.png"
-dest_files=["res://.godot/imported/fence.png-5ba66d90df7840b0d4b1ae4c08842b67.ctex"]
+source_file="res://Santa and deers/snow-tilemap.png"
+dest_files=["res://.godot/imported/snow-tilemap.png-79bd22718172e460b530728d462c5d87.ctex"]
 
 [params]
 
