@@ -331,7 +331,7 @@ size = Vector2(44, 25)
 
 [node name="player" type="CharacterBody2D" unique_id=1564808559]
 position = Vector2(1, 1)
-scale = Vector2(0.8, 0.8)
+scale = Vector2(0.7, 0.7)
 script = SubResource("GDScript_dsygm")
 metadata/_edit_group_ = true
 
@@ -346,3 +346,7 @@ offset = Vector2(0, -8)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=404917736]
 position = Vector2(1, -12.5)
 shape = SubResource("RectangleShape2D_hw6kt")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=865732414]
+zoom = Vector2(1.5, 1.5)
+position_smoothing_enabled = true
