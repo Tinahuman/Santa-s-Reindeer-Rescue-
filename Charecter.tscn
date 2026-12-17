@@ -56,9 +56,7 @@ func play_animation(prefix: String, dir: Vector2)-> void:
 		animated_sprite_2d_2.play(prefix+ \"_l\")
 		
 
-func teleport_to_location(new_location):
-	position= new_location
-	camera.reset_smoothing()
+
 	
 		
 	
@@ -355,4 +353,5 @@ shape = SubResource("RectangleShape2D_hw6kt")
 
 [node name="playerfocus" type="Camera2D" parent="." unique_id=865732414]
 zoom = Vector2(1.5, 1.5)
+limit_smoothed = true
 position_smoothing_enabled = true

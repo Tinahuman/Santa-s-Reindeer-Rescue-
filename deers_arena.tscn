@@ -1194,7 +1194,7 @@ sources/1 = SubResource("TileSetAtlasSource_xxdu1")
 
 [node name="deers arena" type="Node2D" unique_id=20217743]
 y_sort_enabled = true
-position = Vector2(-16, -29)
+position = Vector2(-186, -222)
 
 [node name="player" parent="." unique_id=1564808559 instance=ExtResource("1_k7kp5")]
 position = Vector2(744, 662)
@@ -1307,18 +1307,31 @@ offset = Vector2(0, -25)
 region_enabled = true
 region_rect = Rect2(203, 155, 61, 73)
 
-[node name="TIMER" type="Label" parent="." unique_id=179543745]
-offset_left = 415.0
-offset_top = 28.0
-offset_right = 632.0
-offset_bottom = 60.0
-theme_override_colors/font_color = Color(0.8098141, 0.5680079, 1, 1)
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=677025928]
+
+[node name="TIMER" type="Label" parent="CanvasLayer" unique_id=179543745 node_paths=PackedStringArray("countdown_timer")]
+anchors_preset = -1
+anchor_left = -1.3700001
+anchor_top = -1.506
+anchor_right = 2.141
+anchor_bottom = 2.352
+offset_left = 2334.2402
+offset_top = 973.888
+offset_right = -1373.4323
+offset_bottom = -1479.096
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.8696435, 0.71443564, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("8_xxdu1")
-theme_override_font_sizes/font_size = 31
+theme_override_font_sizes/font_size = 46
 text = "Time left: 100"
 script = ExtResource("8_35dt8")
+countdown_timer = NodePath("../Timer")
+metadata/_edit_use_anchors_ = true
 
-[node name="Timer" type="Timer" parent="TIMER" unique_id=522368208]
+[node name="Timer" type="Timer" parent="CanvasLayer" unique_id=522368208]
 wait_time = 100.0
 one_shot = true
 autostart = true
