@@ -1,6 +1,6 @@
 ~ start
 if GameManager.gifts_collected >= GameManager.total_gifts:
-	Snowman: Wait... you actually found all 9?!...thanyou i guess. you can take the deers.
+	Snowman: Wait... you actually found all 9?!...whatever. You can take the deers.
 	do GameManager.finish_game()
 	=> END
 
@@ -24,7 +24,7 @@ Snowman: .....you would do that for.....me? Fine. FINE!
 - thats nice of you...thankyou
 	Snowman: yea yea.dont get ahead of yourself.
 
-Snowman: I will let you take them.If you give 9 gifts in exchange for 9 deers.
+Snowman: I will let you take them.If you give 9 different objects in exchange for 9 deers.
 Snowman: One time offer, take it or leave it. khekhekh
 Snowman:  you got 150 seconds kiddo ,chop chop. Bring them back before the timer ends.
 Snowman:  If you fail.....well. Santa can forget about his lovely deers. MUHAHAHA.

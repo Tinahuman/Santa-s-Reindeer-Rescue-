@@ -10,6 +10,7 @@ var sfx_player: AudioStreamPlayer
 
 signal gifts_updated(new_count: int)
 signal timer_started
+signal game_won
 
 func _ready() -> void:
 	sfx_player = AudioStreamPlayer.new()
@@ -28,5 +29,4 @@ func finish_game() -> void:
 	gifts_collected = 0
 	gifts_updated.emit(0)
 	has_reindeer = true
-	await get_tree().create_timer(0.8).timeout
-	get_tree().change_scene_to_file("res://Scripts/santalobby.tscn")
+	game_won.emit()
