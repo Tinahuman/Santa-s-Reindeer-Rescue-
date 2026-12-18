@@ -1,23 +1,60 @@
 [gd_scene format=3 uid="uid://cqwxskepn7wnd"]
 
-[ext_resource type="Texture2D" uid="uid://bs6tgqxrnd11x" path="res://Santa, map and deers assets/santadeer1.png" id="1_bqsuc"]
+[ext_resource type="Texture2D" uid="uid://bs6tgqxrnd11x" path="res://Santa, map and deers assets/santadeer1.png" id="1_4s3sj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vrmy5"]
+atlas = ExtResource("1_4s3sj")
+region = Rect2(384, 158, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_itihi"]
+atlas = ExtResource("1_4s3sj")
+region = Rect2(432, 158, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebft6"]
+atlas = ExtResource("1_4s3sj")
+region = Rect2(480, 158, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhvbv"]
+atlas = ExtResource("1_4s3sj")
+region = Rect2(528, 158, 48, 79)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7x3bt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vrmy5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_itihi")
+}],
+"loop": 1,
+"name": &"S_sad",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ebft6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhvbv")
+}],
+"loop": 1,
+"name": &"s_joy",
+"speed": 4.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7x3bt"]
-size = Vector2(31, 5)
+size = Vector2(13, 2)
 
 [node name="Node2D" type="Node2D" unique_id=39396077]
 
-[node name="Santadeer1" type="Sprite2D" parent="." unique_id=1528680770]
-position = Vector2(-0.9999981, 39)
-scale = Vector2(2.2222223, 1.8103448)
-texture = ExtResource("1_bqsuc")
-offset = Vector2(0, -25)
-region_enabled = true
-region_rect = Rect2(432, 168, 36, 58)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1692949395]
+position = Vector2(4, 19)
+sprite_frames = SubResource("SpriteFrames_7x3bt")
+animation = &"s_joy"
+frame_progress = 0.31354293
+offset = Vector2(0, -24)
 
-[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1281213464]
-position = Vector2(-5, 37)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=796062762]
-position = Vector2(5.5, 4.5)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=1385521151]
+position = Vector2(-1.5, 2)
 shape = SubResource("RectangleShape2D_7x3bt")
