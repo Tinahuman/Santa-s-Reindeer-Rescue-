@@ -10,3 +10,8 @@ signal gifts_updated(new_count: int)
 func add_gift() -> void:
 	gifts_collected += 1
 	gifts_updated.emit(gifts_collected)
+
+signal timer_started
+
+func start_timer()->void:
+	timer_started.emit()

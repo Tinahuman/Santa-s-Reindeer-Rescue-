@@ -2768,7 +2768,6 @@ metadata/_edit_use_anchors_ = true
 [node name="Timer" type="Timer" parent="CanvasLayer" unique_id=522368208]
 wait_time = 100.0
 one_shot = true
-autostart = true
 script = ExtResource("10_tmm02")
 
 [node name="ProgressBar" type="ProgressBar" parent="CanvasLayer" unique_id=1755064554]

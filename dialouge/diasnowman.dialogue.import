@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cw4b6jio32u6f"
+path="res://.godot/imported/diasnowman.dialogue-4084e3a2f58d5954e971f63b269185c9.tres"
+
+[deps]
+
+source_file="res://dialouge/diasnowman.dialogue"
+dest_files=["res://.godot/imported/diasnowman.dialogue-4084e3a2f58d5954e971f63b269185c9.tres"]
+
+[params]
+
+defaults=true

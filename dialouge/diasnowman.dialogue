@@ -1,0 +1,27 @@
+~ start
+Snowman: well.well.well....Look who is here. khekhe 
+- uhm..hi..wasup..?
+	Snowman: hmm why are you here.
+- release the reindeers!
+	Snowman: Dont tell me what to do ! you want the deers ? Too bad.
+Snowman: All these deers are mine now khekhe.
+- You're making a mistake , and you know it. Snowman. 
+	Snowman: hmmmm. Mistake. I dont make mistakes.
+- This is urgent. Santa needs them! 
+	Snowman: Hmm. pathetic. I dont care.
+
+player:  You can't cage the holiday spirit by locking up all nine of Santa's reindeer. Look at them waiting for him — don't you think they are better together...?
+player: Please! I need to fulfill my duty!!
+
+Snowman: Fine. FINE!
+- see. It wasnt that hard. Dramaqueen.
+	Snowman: Imbecile. You've got a mouth on you.
+- thats nice of you...thankyou
+	Snowman: yea yea.dont get ahead of yourself.
+
+Snowman: I will let you take them.If you give 9 gifts in exchange for 9 deers.
+Snowman: One time offer, take it or leave it. khekhekh
+Snowman:  you got 100 seconds kiddo ,chop chop. Bring them back before the timer ends.
+Snowman:  If you fail.....well. Santa can forget about his lovely deers. MUHAHAHA.
+do GameManager.start_timer()
+=> END
