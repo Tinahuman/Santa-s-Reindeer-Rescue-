@@ -3683,7 +3683,7 @@ scale = Vector2(0.08701551, 0.09265676)
 texture = ExtResource("12_mj3y3")
 
 [node name="Hand" type="Sprite2D" parent="." unique_id=375579747]
-position = Vector2(2883, 2030.0002)
+position = Vector2(1008.00006, 2249)
 scale = Vector2(0.17125987, 0.19871777)
 texture = ExtResource("11_dhwrb")
 metadata/_edit_group_ = true
@@ -3696,8 +3696,8 @@ position = Vector2(-6.0476074, 23.42627)
 shape = SubResource("RectangleShape2D_7x3bt")
 
 [node name="buttoneye" type="Sprite2D" parent="." unique_id=41811587]
-position = Vector2(4131.9995, 2060)
-scale = Vector2(0.060606744, 0.059895787)
+position = Vector2(4486.0005, 463)
+scale = Vector2(0.06060719, 0.06004039)
 texture = ExtResource("12_4mimn")
 metadata/_edit_group_ = true
 
@@ -3708,8 +3708,8 @@ collectable_name = "button eye"
 shape = SubResource("CircleShape2D_7x3bt")
 
 [node name="chain" type="Sprite2D" parent="." unique_id=512390450]
-position = Vector2(4296, 2059.0002)
-scale = Vector2(0.13206641, 0.10164844)
+position = Vector2(1602.0001, 1504)
+scale = Vector2(0.105019316, 0.088206716)
 texture = ExtResource("13_540fg")
 metadata/_edit_group_ = true
 
@@ -3722,8 +3722,8 @@ rotation = -1.4905112
 shape = SubResource("CircleShape2D_hw6kt")
 
 [node name="carrot" type="Sprite2D" parent="." unique_id=1703829961]
-position = Vector2(3983.9998, 1951)
-scale = Vector2(0.10023013, 0.10273979)
+position = Vector2(3882.0002, 1697)
+scale = Vector2(0.13997658, 0.12899557)
 texture = ExtResource("14_jr4x8")
 metadata/_edit_group_ = true
 
@@ -3737,7 +3737,7 @@ scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("RectangleShape2D_hw6kt")
 
 [node name="special plant" type="Sprite2D" parent="." unique_id=92993573]
-position = Vector2(2651.0002, 1464)
+position = Vector2(3602, 633)
 scale = Vector2(0.16361259, 0.17990659)
 texture = ExtResource("15_niups")
 metadata/_edit_group_ = true
@@ -3750,7 +3750,7 @@ position = Vector2(18.336372, 16.674982)
 shape = SubResource("CircleShape2D_4yvpi")
 
 [node name="candy cane" type="Sprite2D" parent="." unique_id=1214071571]
-position = Vector2(2720.0002, 1405)
+position = Vector2(896, 1024)
 scale = Vector2(0.12598628, 0.11470589)
 texture = ExtResource("16_tmm02")
 metadata/_edit_group_ = true
@@ -3765,7 +3765,7 @@ scale = Vector2(1.0000001, 1)
 shape = SubResource("RectangleShape2D_o44hu")
 
 [node name="hat" type="Sprite2D" parent="." unique_id=261248394]
-position = Vector2(2973, 1741.9999)
+position = Vector2(4347, 2796.0002)
 scale = Vector2(0.133721, 0.11902651)
 texture = ExtResource("17_mj3y3")
 metadata/_edit_group_ = true
@@ -3779,7 +3779,7 @@ scale = Vector2(1, 0.9999997)
 shape = SubResource("RectangleShape2D_voi2y")
 
 [node name="gift box" type="Sprite2D" parent="." unique_id=226660214]
-position = Vector2(4184, 1983)
+position = Vector2(4177, 2662)
 scale = Vector2(0.20360795, 0.1578947)
 texture = ExtResource("18_tmm02")
 metadata/_edit_group_ = true
@@ -3792,7 +3792,7 @@ position = Vector2(-2.453125, 6.333374)
 shape = SubResource("RectangleShape2D_liyit")
 
 [node name="hotchoco" parent="." unique_id=407905333 instance=ExtResource("20_4mimn")]
-position = Vector2(2787, 1488)
+position = Vector2(2167, 927)
 
 [node name="Snowman" parent="." unique_id=1501691482 instance=ExtResource("21_540fg")]
 position = Vector2(2415, 2046)
