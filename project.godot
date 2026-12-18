@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="rescue santa's reindeers"
-run/main_scene="uid://bqjjyw6ixqleh"
+run/main_scene="uid://b1bnhxpi3sllb"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

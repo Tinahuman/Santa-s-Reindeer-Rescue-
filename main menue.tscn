@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://b1bnhxpi3sllb"]
+
+[ext_resource type="Texture2D" uid="uid://o2b2xvfvutun" path="res://Object assets/bag.png" id="1_5jdrp"]
+[ext_resource type="Texture2D" uid="uid://d0otfhcukjhk1" path="res://Object assets/instrutions.png" id="2_qbybv"]
+[ext_resource type="FontFile" uid="uid://cmdr3623jcnrv" path="res://Papernotes.ttf" id="3_ra8j6"]
+[ext_resource type="Script" uid="uid://djr3yk2838b0e" path="res://button_manager.gd" id="4_qnu6s"]
+[ext_resource type="FontFile" uid="uid://cbh8bjmjrisxv" path="res://font.ttf" id="5_g2u7h"]
+[ext_resource type="PackedScene" uid="uid://dfkdx3cjgyuce" path="res://santasadmain menue.tscn" id="6_42bdk"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7x3bt"]
+line_spacing = 1.0
+font_size = 30
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8d1g7"]
+bg_color = Color(0.14117648, 0.7764706, 0.11764706, 0.4392157)
+
+[node name="Node2D" type="Node2D" unique_id=1848475696]
+
+[node name="Bag" type="Sprite2D" parent="." unique_id=1892996913]
+position = Vector2(564, 295.00003)
+scale = Vector2(12.85, 9.35)
+texture = ExtResource("1_5jdrp")
+
+[node name="Instrutions" type="Sprite2D" parent="." unique_id=1431516708]
+position = Vector2(609.57, 278.45)
+scale = Vector2(8.962018, 7.913749)
+texture = ExtResource("2_qbybv")
+region_enabled = true
+region_rect = Rect2(0, 0, 109, 80)
+
+[node name="Label" type="Label" parent="." unique_id=595457943]
+offset_left = 210.0
+offset_top = 141.0
+offset_right = 915.0
+offset_bottom = 506.0
+theme_override_fonts/font = ExtResource("3_ra8j6")
+theme_override_font_sizes/font_size = 10
+text = "                     📍 OH NO!
+
+          Someone stole Santa's reindeer!?
+       
+       Santa needs your help to get them back 
+and save christmas for kids around the world!! 
+
+                                          
+"
+label_settings = SubResource("LabelSettings_7x3bt")
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="." unique_id=742731157]
+offset_left = 515.0
+offset_top = 480.0
+offset_right = 730.0
+offset_bottom = 508.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.6509804)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_ra8j6")
+text = "Click here to enter the frostbite maze"
+
+[node name="remember" type="Label" parent="." unique_id=1562011645]
+offset_left = 243.0
+offset_top = 360.0
+offset_right = 641.0
+offset_bottom = 502.0
+theme_override_colors/font_color = Color(0.4627451, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "                     *REMEMBER*
+Touch Snowman + [SPACEBAR] to talk
+Walk closer to collect objects
+"
+
+[node name="button_manager" type="Control" parent="." unique_id=1680000183]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 236.0
+offset_bottom = 86.0
+script = ExtResource("4_qnu6s")
+
+[node name="Button" type="Button" parent="button_manager" unique_id=2082714216]
+layout_mode = 0
+offset_left = 741.0
+offset_top = 429.0
+offset_right = 917.0
+offset_bottom = 505.0
+theme_override_colors/font_color = Color(0.5137255, 0.42352942, 0.5921569, 1)
+theme_override_colors/font_hover_color = Color(0.02745098, 0.81960785, 0.050980393, 1)
+theme_override_colors/icon_normal_color = Color(1, 0.35073367, 0.28570652, 0.77254903)
+theme_override_colors/icon_hover_pressed_color = Color(1, 0.5411765, 1, 1)
+theme_override_fonts/font = ExtResource("5_g2u7h")
+theme_override_font_sizes/font_size = 67
+theme_override_styles/hover = SubResource("StyleBoxFlat_8d1g7")
+text = "START"
+
+[node name="StaticBody2D" parent="." unique_id=563690646 instance=ExtResource("6_42bdk")]
+position = Vector2(814, 262)
+scale = Vector2(4, 4)
+
+[connection signal="pressed" from="button_manager/Button" to="button_manager" method="_on_button_pressed"]

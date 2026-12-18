@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dfkdx3cjgyuce"]
+
+[ext_resource type="Texture2D" uid="uid://bs6tgqxrnd11x" path="res://Santa, map and deers assets/santadeer1.png" id="1_03esw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vrmy5"]
+atlas = ExtResource("1_03esw")
+region = Rect2(384, 158, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_itihi"]
+atlas = ExtResource("1_03esw")
+region = Rect2(432, 158, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebft6"]
+atlas = ExtResource("1_03esw")
+region = Rect2(480, 158, 48, 79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhvbv"]
+atlas = ExtResource("1_03esw")
+region = Rect2(528, 158, 48, 79)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7x3bt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vrmy5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_itihi")
+}],
+"loop": 1,
+"name": &"S_sad",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ebft6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhvbv")
+}],
+"loop": 1,
+"name": &"s_joy",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7x3bt"]
+size = Vector2(13, 2)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=563690646]
+position = Vector2(243, 452)
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1905279385]
+position = Vector2(4, 19)
+sprite_frames = SubResource("SpriteFrames_7x3bt")
+animation = &"S_sad"
+autoplay = "S_sad"
+frame_progress = 0.88815993
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1656982473]
+position = Vector2(2.5, 21)
+shape = SubResource("RectangleShape2D_7x3bt")
