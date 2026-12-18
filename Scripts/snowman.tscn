@@ -158,7 +158,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"s_i",
-"speed": 5.0
+"speed": 7.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -190,12 +190,18 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_7x3bt"]
+radius = 23.086792
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1501691482]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1323560068]
 sprite_frames = SubResource("SpriteFrames_7x3bt")
-animation = &"s_"
-frame = 6
-frame_progress = 0.05233054
+animation = &"s_i"
+autoplay = "s_i"
+frame_progress = 0.09677766
+offset = Vector2(0, -27)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=263850172]
+position = Vector2(0, -22)
+shape = SubResource("CircleShape2D_7x3bt")

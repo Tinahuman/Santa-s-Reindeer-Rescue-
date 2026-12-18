@@ -5,7 +5,7 @@
 [sub_resource type="GDScript" id="GDScript_dsygm"]
 script/source = "extends CharacterBody2D
 
-const SPEED = 400
+const SPEED = 510
 
 var last_direction: Vector2= Vector2.RIGHT
 

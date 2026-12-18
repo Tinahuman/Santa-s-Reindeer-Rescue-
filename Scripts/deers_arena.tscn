@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://wvr433ooo22s" path="res://addons/label.gd" id="9_tmm02"]
 [ext_resource type="Script" uid="uid://dxik4blg3fo4w" path="res://addons/timer.gd" id="10_tmm02"]
 [ext_resource type="Texture2D" uid="uid://b73yyd585pfa4" path="res://Object assets/{F20AAA0E-309F-4F7A-8412-E315AEE35FC4}-Photoroom.png" id="11_dhwrb"]
+[ext_resource type="Script" uid="uid://m5gen6ywbdic" path="res://Scripts/progress_bar.gd" id="11_niups"]
 [ext_resource type="Texture2D" uid="uid://cjbqul5460jtx" path="res://Object assets/{D16EA712-D94A-4B64-9438-6ECD7CC6A01C}-Photoroom.png" id="12_4mimn"]
 [ext_resource type="PackedScene" uid="uid://d3guctvijy3nb" path="res://Scripts/collectablecomponent.tscn" id="12_dhwrb"]
 [ext_resource type="Texture2D" uid="uid://leftvg6ctg0s" path="res://Object assets/{3903B3BA-85AC-47E3-BFE7-FCD27E98308B}-Photoroom.png" id="13_540fg"]
@@ -20,6 +21,8 @@
 [ext_resource type="Texture2D" uid="uid://bu7864gvma4jd" path="res://Object assets/{82F514B8-7C12-4C53-A2E0-E7BD2BDE96C9}.png" id="17_mj3y3"]
 [ext_resource type="Texture2D" uid="uid://cxn7a3wmfkp76" path="res://Object assets/{2E9AA637-2D8E-4E82-B16D-5D9F3D3B5831}-Photoroom.png" id="18_tmm02"]
 [ext_resource type="PackedScene" uid="uid://bl3vjiasv330j" path="res://Scripts/hot cocoa.tscn" id="20_4mimn"]
+[ext_resource type="PackedScene" uid="uid://bfx7xw4gregjg" path="res://Scripts/snowman.tscn" id="21_540fg"]
+[ext_resource type="Script" uid="uid://bayp0wh8se0u5" path="res://Scripts/game_manager.gd" id="23_mj3y3"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1i233"]
 
@@ -1379,7 +1382,7 @@ region_enabled = true
 region_rect = Rect2(203, 155, 61, 73)
 
 [node name="player" parent="." unique_id=1564808559 instance=ExtResource("7_mj3y3")]
-position = Vector2(2465, 1980)
+position = Vector2(2543, 1977.0001)
 scale = Vector2(0.6, 0.6)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=677025928]
@@ -1411,6 +1414,22 @@ wait_time = 100.0
 one_shot = true
 autostart = true
 script = ExtResource("10_tmm02")
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer" unique_id=1755064554]
+anchors_preset = -1
+anchor_left = 0.010000001
+anchor_top = 0.031000001
+anchor_right = 0.010000001
+anchor_bottom = 0.031000001
+offset_left = -0.52000046
+offset_top = -0.08800125
+offset_right = 33.48
+offset_bottom = 441.912
+max_value = 9.0
+step = 1.0
+fill_mode = 3
+show_percentage = false
+script = ExtResource("11_niups")
 
 [node name="Hand" type="Sprite2D" parent="." unique_id=375579747]
 position = Vector2(1005, 2251)
@@ -1516,3 +1535,10 @@ shape = SubResource("RectangleShape2D_liyit")
 
 [node name="hotchoco" parent="." unique_id=407905333 instance=ExtResource("20_4mimn")]
 position = Vector2(1368, 1599)
+
+[node name="Snowman" parent="." unique_id=1501691482 instance=ExtResource("21_540fg")]
+position = Vector2(2415, 2046)
+scale = Vector2(3, 3)
+
+[node name="Node" type="Node" parent="." unique_id=1208492965]
+script = ExtResource("23_mj3y3")
