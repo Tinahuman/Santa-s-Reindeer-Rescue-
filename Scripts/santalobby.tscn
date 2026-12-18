@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bcpdxgj3ikopw" path="res://Santa, map and deers assets/fence.png" id="2_py8ne"]
 [ext_resource type="Texture2D" uid="uid://cbf3isej7wnr6" path="res://Santa, map and deers assets/snow-tilemap.png" id="3_hwemp"]
 [ext_resource type="Texture2D" uid="uid://gcalwp1hano7" path="res://Santa, map and deers assets/winter items.png" id="4_y6bd2"]
+[ext_resource type="FontFile" uid="uid://cex3i5v632bx" path="res://MerryChristmasFlake.ttf" id="7_hwemp"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gtf4s"]
 texture = ExtResource("1_uhvbv")
@@ -208,8 +209,14 @@ shape = SubResource("RectangleShape2D_7x3bt")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1743503527]
 
 [node name="ThankYouLabel" type="Label" parent="CanvasLayer" unique_id=1206422625]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 223.0
+offset_top = 270.0
+offset_right = 1065.0
+offset_bottom = 374.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.42440417, 0.0022927565, 0.8523202, 1)
+theme_override_fonts/font = ExtResource("7_hwemp")
+theme_override_font_sizes/font_size = 100
 text = "Thankyou for saving Christmas!"
 
 [node name="Sleigh" type="Sprite2D" parent="." unique_id=2021420323]
