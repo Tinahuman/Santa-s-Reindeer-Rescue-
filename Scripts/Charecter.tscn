@@ -11,6 +11,7 @@ var last_direction: Vector2= Vector2.RIGHT
 
 @onready var animated_sprite_2d_2: AnimatedSprite2D = $AnimatedSprite2D2
 @onready var camera: Camera2D =$playerfocus
+@onready var actionable_finder: Area2D = $ActionableFinder
 
 func _physics_process(_delta: float)-> void:
 	process_movement()
@@ -55,12 +56,12 @@ func play_animation(prefix: String, dir: Vector2)-> void:
 	elif dir.x<0:
 		animated_sprite_2d_2.play(prefix+ \"_l\")
 		
-
-
-	
-		
-	
-	
+func _unhandled_input(_event: InputEvent) -> void:
+	if Input.is_action_just_pressed(\"ui_accept\"):
+		var actionables = actionable_finder.get_overlapping_areas()
+		if actionables.size() > 0:
+			actionables[0].action()
+			return
 "
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_u0pso"]
@@ -333,11 +334,14 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hw6kt"]
 size = Vector2(44, 25)
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hw6kt"]
+radius = 22.857141
+height = 68.57142
+
 [node name="player" type="CharacterBody2D" unique_id=1564808559]
-position = Vector2(5.9604645e-08, 3.9999998)
+position = Vector2(0.99999994, 10.000001)
 scale = Vector2(0.7, 0.7)
 script = SubResource("GDScript_dsygm")
-metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=614907906]
 position = Vector2(6, 0)
@@ -358,3 +362,14 @@ process_callback = 0
 limit_enabled = false
 position_smoothing_enabled = true
 rotation_smoothing_enabled = true
+
+[node name="ActionableFinder" type="Area2D" parent="." unique_id=939132080]
+position = Vector2(1.1920929e-07, -22.857143)
+scale = Vector2(0.99999994, 0.99999994)
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ActionableFinder" unique_id=1982933612]
+position = Vector2(4.973799e-14, 10)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_hw6kt")
