@@ -1,4 +1,9 @@
 ~ start
+if GameManager.gifts_collected >= GameManager.total_gifts:
+	Snowman: Wait... you actually found all 9?!...thanyou i guess. you can take the deers.
+	do GameManager.finish_game()
+	=> END
+
 Snowman: well.well.well....Look who is here. khekhe 
 - uhm..hi..wasup..?
 	Snowman: hmm why are you here.

@@ -13,5 +13,13 @@ func add_gift() -> void:
 
 signal timer_started
 
+func finish_game() -> void:
+	gifts_collected = 0
+	gifts_updated.emit(0)
+	has_reindeer = true
+	await get_tree().create_timer(0.8).timeout
+	get_tree().change_scene_to_file("res://Scripts/santalobby.tscn")
+
+
 func start_timer()->void:
 	timer_started.emit()
