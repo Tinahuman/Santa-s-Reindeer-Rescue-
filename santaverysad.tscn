@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://ca0h0is8qni4g"]
+
+[ext_resource type="Texture2D" uid="uid://djjvmyxs1mumj" path="res://Santa, map and deers assets/santaballing.png" id="1_nbn44"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ovhw"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(329, 0, 47, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qfpu3"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(5, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1ske"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(53, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bs10v"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(101, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1s6f"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(149, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2oke"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(197, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j56lv"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(245, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yp8yv"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(293, 0, 32, 101)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5nlqm"]
+atlas = ExtResource("1_nbn44")
+region = Rect2(341, 0, 32, 101)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7x3bt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ovhw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qfpu3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m1ske")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bs10v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1s6f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2oke")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j56lv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yp8yv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5nlqm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=2042696663]
+sprite_frames = SubResource("SpriteFrames_7x3bt")
+autoplay = "default"
+frame_progress = 0.01812633
